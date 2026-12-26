@@ -1,0 +1,2 @@
+import{t as e}from"./rolldown-runtime.Bi-D_2cA.mjs";function t(e,t){return{description:`Cartridge Studio designs and builds websites in Framer. Every project is a cartridge: slot one in and the machine plays it.`,favicon:`/cartridge/assets/assets/62ZTg2zhsgZMcPTH0Dgch6RagfE.png`,robots:`max-image-preview:large`,socialImage:`/cartridge/assets/assets/hRKhB87zhGbqeL8VQMhmzMJHHw.png`,title:`Cartridge Studio | Portfolio player`}}function n(){return(n=e((()=>{})))()}export{t as n,n as t};
+//# sourceMappingURL=siteMetadata.BBwIJ4md.mjs.map
